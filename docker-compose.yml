@@ -1,0 +1,5 @@
+services:
+  sipcall:
+    build: .
+    container_name: sipcall
+    network_mode: host
